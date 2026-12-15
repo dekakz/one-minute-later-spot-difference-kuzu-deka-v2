@@ -1,0 +1,26 @@
+/* ONE MINUTE LATER page frame: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #141021; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage-wrap { width: min(1280px, 100vw); padding: 8px; }
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+  cursor: crosshair;
+  background: #1d1430;
+}
+#fallback-note {
+  color: #b9a8d9;
+  text-align: center;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
